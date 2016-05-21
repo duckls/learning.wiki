@@ -7,7 +7,7 @@
 
 * [Markdown 编辑器](#4)
 
-* [Markdown 功能](#5)
+* [Markdown 资料](#5)
 
 
 ######-------------------------------华丽分割线-----------------------------
@@ -43,9 +43,28 @@ Markdown|快捷键|输出后的效果
 
 * [web 编辑器](http://marxi.co)
 
-#### <span id="5">功能</span> 
+#### <span id="5">资料</span> 
+
+* [中文语法](http://wowubuntu.com/markdown/)
 
 
+```Objective-C
+
+#import <UIKit/UIKit.h>
+#import "Dependency.h"
+
+@protocol WorldDataSource
+@optional
+- (NSString*)worldName;
+@required
+- (BOOL)allowsToLive;
+@end
+
+@property (nonatomic, readonly) NSString *title;
+- (IBAction) show;
+@end
+
+```
 
 
 
