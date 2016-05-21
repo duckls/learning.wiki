@@ -88,7 +88,7 @@ puts markdown.to_html
 <font color=gray size=72>color=gray</font>
 
 
-初学还有很多不会，希望得最指出。
+初学还有很多不会，希望得到指出。
 
 
 
