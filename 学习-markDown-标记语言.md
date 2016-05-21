@@ -28,9 +28,23 @@ Markdown|快捷键|输出后的效果
 `code`|Ctrl/⌘ + Shift + K|Inline Code
 ![alt](http://)|Ctrl/⌘ + Shift + I|Image
 * item|Ctrl + L|List
+> quote|Ctrl + Q|Blockquote
 
 #### <span id="4">编辑器</span> 
-常用的Markdown 编辑器
+常用的 mac Markdown 编辑器
+
+* Atom
+
+* Byword
+
+* [Mou 编辑器](http://25.io/mou/)
+
+* MacDown
+
+* [web 编辑器](http://marxi.co)
+
+#### <span id="5">功能</span> 
+
 
 
 
