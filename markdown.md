@@ -48,6 +48,7 @@ Markdown|快捷键|输出后的效果
 * [简书](http://www.jianshu.com/p/q81RER)
 * [github](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Markdown 支持那些编程语言高亮显示](https://highlightjs.org/static/demo/)
+* [Markdown 官方文档](http://daringfireball.net/projects/markdown/syntax)
 
 #### <span id="6">示例</span> 
 
