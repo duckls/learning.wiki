@@ -76,6 +76,14 @@ markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 </code>
 
+	所料带几分
+	
+`//建立关联
+    objc_setAssociatedObject(vctl, &viewControllerKey, self,OBJC_ASSOCIATION_ASSIGN);
+    [vctl addChildViewController:self];
+    [vctl.view addSubview:self.view];
+`
+
 * 显示图片
 ![图片](https://ss0.bdstatic.com/94oJfD_bAAcT8t7mm9GUKT-xh_/timg?image&quality=100&size=b4000_4000&sec=1463811940&di=055e9ddb13b2b59b56114aca91a0fd16&src=http://img.ugirls.com/uploads/cooperate/baidu/20160519maipingguo.jpg)
 * 超链接
