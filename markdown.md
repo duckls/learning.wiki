@@ -40,7 +40,7 @@ Markdown|快捷键|输出后的效果
   * MacDown
   * [web 编辑器](http://marxi.co)
 
-#### <span id="6">资料</span> 
+#### <span id=#6>资料</span> 
 
 * [中文语法](http://wowubuntu.com/markdown/)
 * [改变字体、颜色](http://blog.csdn.net/testcs_dn/article/details/45719357)
