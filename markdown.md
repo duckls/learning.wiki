@@ -73,13 +73,14 @@ Markdown|快捷键|输出后的效果
 
 ```
 <code>require 'redcarpet'
+<code>代码</code>
 markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 </code>
 
 	测试分割线 例起一行 按 tab 键
 	
-`//建立关联
+`//建立关联 ` 代码 `
     objc_setAssociatedObject(vctl, &viewControllerKey, self,OBJC_ASSOCIATION_ASSIGN);
     [vctl addChildViewController:self];
     [vctl.view addSubview:self.view];
