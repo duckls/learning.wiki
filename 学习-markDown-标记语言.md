@@ -5,6 +5,10 @@
 
 * [Markdown 常用快捷键](#3) 
 
+* [Markdown 编辑器](#4)
+
+* [Markdown 功能](#5)
+
 
 ######-------------------------------华丽分割线-----------------------------
 
@@ -24,6 +28,11 @@ Markdown|快捷键|输出后的效果
 `code`|Ctrl/⌘ + Shift + K|Inline Code
 ![alt](http://)|Ctrl/⌘ + Shift + I|Image
 * item|Ctrl + L|List
+
+#### <span id="4">编辑器</span> 
+>常用的Markdown 编辑器
+
+
 
 
 
