@@ -12,3 +12,10 @@
 * 名人博客
     * [破船之家](http://beyondvincent.com/archives/)
     * [喵神-OneV's Den](https://onevcat.com) objc中国的发起人，VVDocumenter 插件的作者
+    * [破船之家](http://beyondvincent.com/archives/)
+    * [一只魔法师的工坊](http://blog.ibireme.com)   
+    * [NSHipster](http://nshipster.cn)
+    * [破船之家](http://beyondvincent.com/archives/)  
+    * [更多博客请点击](https://github.com/tangqiaoboy/iOSBlogCN)
+    
+    
