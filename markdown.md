@@ -69,21 +69,9 @@ Markdown|快捷键|输出后的效果
 @end
 
 ```
-<code>
-require 'redcarpet'
-#import <UIKit/UIKit.h>
-#import "Dependency.h"
-
-@protocol WorldDataSource
-@optional
-- (NSString*)worldName;
-@required
-- (BOOL)allowsToLive;
-@end
-
-@property (nonatomic, readonly) NSString *title;
-- (IBAction) show;
-@end
+<code>require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
 </code>
 
 * 显示图片
