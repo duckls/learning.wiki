@@ -49,6 +49,7 @@ Markdown|快捷键|输出后的效果
 * [github](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Markdown 支持那些编程语言高亮显示](https://highlightjs.org/static/demo/)
 * [Markdown 官方文档](http://daringfireball.net/projects/markdown/syntax)
+* [Markdown 少数派](http://sspai.com/25137)
 
 #### <span id="6">示例</span> 
 
@@ -76,7 +77,7 @@ markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 </code>
 
-	所料带几分
+	测试分割线 例起一行 按 tab 键
 	
 `//建立关联
     objc_setAssociatedObject(vctl, &viewControllerKey, self,OBJC_ASSOCIATION_ASSIGN);
