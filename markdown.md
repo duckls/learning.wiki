@@ -9,7 +9,7 @@
 
 * [Markdown 资料](#5)
 
-* [Markdown 示例](#5)
+* [Markdown 示例](#6)
 
 
 ######-------------------------------华丽分割线-----------------------------
@@ -32,7 +32,7 @@ Markdown|快捷键|输出后的效果
 * item|Ctrl + L|List
 > quote|Ctrl + Q|Blockquote
 
-#### <span id="4">编辑器</span> 
+#### <span id=6>编辑器</span> 
 * 常用的 mac Markdown 编辑器
   * Atom
   * Byword
@@ -40,7 +40,7 @@ Markdown|快捷键|输出后的效果
   * MacDown
   * [web 编辑器](http://marxi.co)
 
-#### <span id="5">资料</span> 
+#### <span id="6">资料</span> 
 
 * [中文语法](http://wowubuntu.com/markdown/)
 * [改变字体、颜色](http://blog.csdn.net/testcs_dn/article/details/45719357)
