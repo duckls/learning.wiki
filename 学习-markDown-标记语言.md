@@ -70,9 +70,8 @@ Markdown|快捷键|输出后的效果
 
 ```
 * 字体颜色
-
+<span style="color: green"> Some green text </span>
 <font color=#0099ff size=3 face="黑体">color=#0099ff size=72 face="黑体"</font>
-
 
 
 
