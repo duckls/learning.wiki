@@ -69,7 +69,7 @@ Markdown|快捷键|输出后的效果
 @end
 
 ```
-
+<code>```
 require 'redcarpet'
 #import <UIKit/UIKit.h>
 #import "Dependency.h"
@@ -84,7 +84,7 @@ require 'redcarpet'
 @property (nonatomic, readonly) NSString *title;
 - (IBAction) show;
 @end
-
+</code>
 * 显示图片
 ![图片](https://ss0.bdstatic.com/94oJfD_bAAcT8t7mm9GUKT-xh_/timg?image&quality=100&size=b4000_4000&sec=1463811940&di=055e9ddb13b2b59b56114aca91a0fd16&src=http://img.ugirls.com/uploads/cooperate/baidu/20160519maipingguo.jpg)
 * 超链接
@@ -96,7 +96,6 @@ require 'redcarpet'
 <font color=#0099ff size=7 face="黑体">color=#0099ff size=72 face="黑体"</font>
 <font color=#00ffff size=72>color=#00ffff</font>
 <font color=gray size=72>color=gray</font>
-
 
 
 
