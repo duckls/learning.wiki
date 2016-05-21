@@ -52,7 +52,6 @@ Markdown|快捷键|输出后的效果
 
 * 高亮显示代码
 
-  *
 ```Objective-C
 
 #import <UIKit/UIKit.h>
