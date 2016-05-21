@@ -9,6 +9,8 @@
 
 * [Markdown 资料](#5)
 
+* [Markdown 示例](#5)
+
 
 ######-------------------------------华丽分割线-----------------------------
 
@@ -31,23 +33,26 @@ Markdown|快捷键|输出后的效果
 > quote|Ctrl + Q|Blockquote
 
 #### <span id="4">编辑器</span> 
-常用的 mac Markdown 编辑器
-
-* Atom
-
-* Byword
-
-* [Mou 编辑器](http://25.io/mou/)
-
-* MacDown
-
-* [web 编辑器](http://marxi.co)
+* 常用的 mac Markdown 编辑器
+  * Atom
+  * Byword
+  * [Mou 编辑器](http://25.io/mou/)
+  * MacDown
+  * [web 编辑器](http://marxi.co)
 
 #### <span id="5">资料</span> 
 
 * [中文语法](http://wowubuntu.com/markdown/)
+* [改变字体、颜色](http://blog.csdn.net/testcs_dn/article/details/45719357)
+* [简书](http://www.jianshu.com/p/q81RER)
+* [github](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Markdown 支持那些编程语言高亮显示](http://wowubuntu.com/markdown/)
 
+#### <span id="6">示例</span> 
 
+* 高亮显示代码
+
+  *
 ```Objective-C
 
 #import <UIKit/UIKit.h>
