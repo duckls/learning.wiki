@@ -14,9 +14,7 @@ Markdown具有一系列衍生版本，用于扩展Markdown的功能（如表格�
 #### <span id="2">用途</span>
 Markdown的语法简洁明了、学习容易，而且功能比纯文本更强，因此有很多人用它写博客。世界上最流行的博客平台WordPress和大型CMS如Joomla、Drupal都能很好的支持Markdown。完全采用Markdown编辑器的博客平台有Ghost和Typecho。
 用于编写说明文档，并且以“README.MD”的文件名保存在软件的目录下面。除了README文件外，issues和wiki均支持markdown语法。 
-#### <span id="2">常用快捷键</span> 
-
-
+#### <span id="3">常用快捷键</span> 
 Markdown|快捷键|输出后的效果
 ---|---|---
 **text**|Ctrl/⌘ + B|Bold
@@ -26,6 +24,8 @@ Markdown|快捷键|输出后的效果
 `code`|Ctrl/⌘ + Shift + K|Inline Code
 ![alt](http://)|Ctrl/⌘ + Shift + I|Image
 * item|Ctrl + L|List
+
+
 
 
 
