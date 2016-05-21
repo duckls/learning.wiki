@@ -3,13 +3,30 @@
 
 * [Markdown 用途](#2)  
 
-* [Markdown 指南](#3) 
+* [Markdown 常用快捷键](#3) 
 
-######-------------------------华丽分割线-----------------------
+
+######-------------------------------华丽分割线-----------------------------
 
 #### <span id="1">简述</span>
 Markdown是一种可以使用普通文本编辑器编写的标记语言，通过简单的标记语法，它可以使普通文本内容具有一定的格式。
 Markdown具有一系列衍生版本，用于扩展Markdown的功能（如表格、脚注、内嵌HTML等等），这些功能原初的Markdown尚不具备，它们能让Markdown转换成更多的格式，例如LaTeX，Docbook。Markdown增强版中比较有名的有Markdown Extra、MultiMarkdown、 Maruku等。这些衍生版本要么基于工具，如Pandoc；要么基于网站，如GitHub和Wikipedia，在语法上基本兼容，但在一些语法和渲染效果上有改动。
 #### <span id="2">用途</span>
 Markdown的语法简洁明了、学习容易，而且功能比纯文本更强，因此有很多人用它写博客。世界上最流行的博客平台WordPress和大型CMS如Joomla、Drupal都能很好的支持Markdown。完全采用Markdown编辑器的博客平台有Ghost和Typecho。
-用于编写说明文档，并且以“README.MD”的文件名保存在软件的目录下面。
+用于编写说明文档，并且以“README.MD”的文件名保存在软件的目录下面。除了README文件外，issues和wiki均支持markdown语法。 
+#### <span id="2">常用快捷键</span> 
+Markdown|快捷键|输出后的效果
+---|---|
+**text**|Ctrl/⌘ + B|Bold
+*text*|Ctrl/⌘ + I|Ctrl/⌘ + I
+~~text~~|Ctrl + Alt + U|Strike-through
+[title](http://)|Ctrl/⌘ + K|Link
+`code`|Ctrl/⌘ + Shift + K|Inline Code
+![alt](http://)|Ctrl/⌘ + Shift + I|Image
+* item|Ctrl + L|List
+
+
+
+
+
+
