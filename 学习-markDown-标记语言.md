@@ -78,6 +78,7 @@ Markdown|快捷键|输出后的效果
 <font color=#0099ff size=3 face="黑体">color=#0099ff size=72 face="黑体"</font>
 
 
+<font color="green"> Some green text </font>
 
 
 
